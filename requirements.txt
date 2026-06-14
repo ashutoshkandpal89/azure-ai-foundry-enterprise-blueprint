@@ -1,0 +1,45 @@
+# ─── Azure AI core ───────────────────────────────────────────────────────────
+azure-ai-projects>=1.0.0
+azure-ai-agents>=1.0.0
+azure-identity>=1.17.0
+azure-keyvault-secrets>=4.8.0
+
+# ─── OpenAI SDK ───────────────────────────────────────────────────────────────
+openai>=1.40.0
+
+# ─── Azure AI Language ────────────────────────────────────────────────────────
+azure-ai-textanalytics>=5.3.0
+
+# ─── Azure AI Speech ──────────────────────────────────────────────────────────
+azure-cognitiveservices-speech>=1.38.0
+
+# ─── Azure AI Translator ──────────────────────────────────────────────────────
+azure-ai-translation-text>=1.0.0
+
+# ─── Azure AI Document Intelligence ──────────────────────────────────────────
+azure-ai-documentintelligence>=1.0.0
+
+# ─── Azure AI Search ──────────────────────────────────────────────────────────
+azure-search-documents>=11.6.0
+
+# ─── Azure AI Content Safety ──────────────────────────────────────────────────
+azure-ai-contentsafety>=1.0.0
+
+# ─── Azure Storage ────────────────────────────────────────────────────────────
+azure-storage-blob>=12.20.0
+
+# ─── Web framework ────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+
+# ─── Optional demo UI ─────────────────────────────────────────────────────────
+streamlit>=1.36.0
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+httpx>=0.27.0
+tenacity>=8.3.0          # retry logic for API calls
+rich>=13.7.0             # pretty logging
+pytest>=8.2.0
+pytest-asyncio>=0.23.0
